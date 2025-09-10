@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Libre Franklin", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+body {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  gap: 5rem;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+h1 {
+  font-weight: 400;
+  color: hsl(212, 6%, 44%);
+}
+
+h2,
+h3 {
+  color: hsl(234, 12%, 34%);
+}
+
+header p {
+  width: 32rem;
+  line-height: 1.5rem;
+  color: hsl(234, 12%, 34%);
+}
+
+p {
+  color: hsl(212, 6%, 44%);
+}
+
+main {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 23rem;
+  height: 14rem;
+  padding: 20px 20px;
+  box-shadow: 10px 10px 10px 10px hsl(212, 6%, 44%);
+  border-radius: 10px;
+  gap: 2.5rem;
+}
+
+.card img {
+  width: 4rem;
+  transform: translateX(16rem);
+}
+
+.main-section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.details h3 {
+  font-size: x-large;
+}
+
+#card-1 {
+  border-top: 4px solid hsl(180, 62%, 55%);
+}
+
+#card-2 {
+  border-top: 4px solid hsl(0, 78%, 62%);
+}
+
+#card-3 {
+  border-top: 4px solid hsl(34, 97%, 64%);
+}
+
+#card-4 {
+  border-top: 4px solid hsl(212, 86%, 64%);
+}
+
+@media screen and (min-width: 340px) and (max-width: 700px) {
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+
+  header h1 {
+    font-size: 25px;
+  }
+
+  header p {
+    width: 20rem;
+    line-height: 1.5rem;
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+}
